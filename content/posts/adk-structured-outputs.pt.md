@@ -1,5 +1,5 @@
 ---
-title: "Google ADK structured outputs: agente que responde em JSON com Pydantic"
+title: "Agente de IA que responde como API, com custo zero (Google ADK + Pydantic)"
 date: 2026-11-30
 slug: adk-structured-outputs
 description: "Como fazer um agente do Google ADK responder em JSON: uma classe Pydantic em output_schema, o resultado salvo no state com output_key e tudo rodando em modelo local."
@@ -14,7 +14,7 @@ categories: ['python']
 
 {{< youtube VIDEO_ID_ep04 >}}
 
-Um modelo de linguagem responde cada hora de um jeito. Para uma pessoa tudo bem, para o seu programa não. No [episódio anterior](/pt/posts/adk-other-llm-agent/) o agente passou a rodar com modelo local; agora ele responde num **formato fixo**. Este é o quarto vídeo da série **ADK, do iniciante ao avançado**, e o código está no [repositório](https://github.com/Matheus-Thurler/youtube-projects/tree/master/ADK-Iniciante%20ao%20Avancado/04-structured-outputs).
+Um modelo de linguagem responde cada hora de um jeito. Para uma pessoa tudo bem, para o seu programa não. No [episódio anterior](/pt/posts/adk-other-llm-agent/) o agente passou a rodar com modelo local; agora ele responde num **formato fixo**, como uma API, ainda sem pagar nada por chamada. Este é o quarto vídeo da série **ADK, do iniciante ao avançado**, e o código está no [repositório](https://github.com/Matheus-Thurler/youtube-projects/tree/master/ADK-Iniciante%20ao%20Avancado/04-structured-outputs).
 
 ## O agente
 
