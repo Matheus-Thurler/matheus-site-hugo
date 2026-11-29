@@ -12,7 +12,7 @@ tags: ['google-adk', 'ai-agents', 'python', 'pydantic', 'structured-outputs', 't
 categories: ['python']
 ---
 
-{{< youtube VIDEO_ID_ep04 >}}
+{{< youtube Z_LuqYSv-Dw >}}
 
 Um modelo de linguagem responde cada hora de um jeito. Para uma pessoa tudo bem, para o seu programa não. No [episódio anterior](/pt/posts/adk-other-llm-agent/) o agente passou a rodar com modelo local; agora ele responde num **formato fixo**, como uma API, ainda sem pagar nada por chamada. Este é o quarto vídeo da série **ADK, do iniciante ao avançado**, e o código está no [repositório](https://github.com/Matheus-Thurler/youtube-projects/tree/master/ADK-Iniciante%20ao%20Avancado/04-structured-outputs).
 

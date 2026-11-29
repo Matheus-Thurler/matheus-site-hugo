@@ -12,7 +12,7 @@ tags: ['google-adk', 'ai-agents', 'python', 'pydantic', 'structured-outputs', 't
 categories: ['python']
 ---
 
-{{< youtube VIDEO_ID_ep04 >}}
+{{< youtube Z_LuqYSv-Dw >}}
 
 A language model answers differently every time. That is fine for a person, not for your program. In the [previous episode](/posts/adk-other-llm-agent/) the agent moved to a local model; now it answers in a **fixed format**, like an API, still with no per-call cost. This is the fourth video of the series **ADK, from beginner to advanced** (in Portuguese), and the code is in the [repository](https://github.com/Matheus-Thurler/youtube-projects/tree/master/ADK-Iniciante%20ao%20Avancado/04-structured-outputs).
 
