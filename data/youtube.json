@@ -1,6 +1,15 @@
 {
   "recent_videos": [
     {
+      "id": "Z_LuqYSv-Dw",
+      "title": "Agente de IA que Responde como API, com Custo Zero (Google ADK)",
+      "description": "Faça seu agente de IA responder JSON como uma API, com custo zero de modelo: tudo rodando na sua máquina.\nStructured Outputs no Google ADK com Pydantic, output_schema e output_key, usando LM Studio.\n\n...",
+      "published_at": "2026-11-30T15:00:20+00:00",
+      "thumbnail": "/images/youtube/Z_LuqYSv-Dw.webp",
+      "embed_url": "https://www.youtube.com/embed/Z_LuqYSv-Dw",
+      "watch_url": "https://youtu.be/Z_LuqYSv-Dw"
+    },
+    {
       "id": "0JEAWbpLbag",
       "title": "Agente de IA local grátis: Google ADK com LM Studio (sem API paga)",
       "description": "Aprenda a rodar agentes de IA do Google ADK usando modelos locais no LM Studio, sem depender do Gemini nem pagar por API.\nDescubra como configurar o LiteLLM com o LlmAgent, ajustar o .env e testar seu...",
@@ -8,18 +17,9 @@
       "thumbnail": "/images/youtube/0JEAWbpLbag.webp",
       "embed_url": "https://www.youtube.com/embed/0JEAWbpLbag",
       "watch_url": "https://youtu.be/0JEAWbpLbag"
-    },
-    {
-      "id": "EI9kTlUM7KY",
-      "title": "Como criar agente de IA com ferramentas (Google ADK em Python)",
-      "description": "Aprenda a criar um Tool Agent no Google ADK e dê superpoderes ao seu agente usando funções em Python para consultar APIs reais de clima e horário.\nNeste segundo episódio, veja na prática como o modelo...",
-      "published_at": "2026-11-25T15:02:23+00:00",
-      "thumbnail": "/images/youtube/EI9kTlUM7KY.webp",
-      "embed_url": "https://www.youtube.com/embed/EI9kTlUM7KY",
-      "watch_url": "https://youtu.be/EI9kTlUM7KY"
     }
   ],
-  "last_updated": "2026-11-28T05:02:17.872215",
+  "last_updated": "2026-11-30T15:05:15.229589",
   "total_videos": 2,
   "source": "rss_feed"
 }
