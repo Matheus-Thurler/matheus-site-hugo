@@ -1,25 +1,25 @@
 {
   "recent_videos": [
     {
+      "id": "vyDTwed8JRc",
+      "title": "Agente de IA Feito com YAML (Google ADK, Custo Zero)",
+      "description": "Monte um time de agentes de IA no Google ADK: um coordenador que delega para especialistas, tudo rodando com modelos free.\nMulti-agent com sub_agents em 3 formas: Python, YAML com agent.py e só YAML, ...",
+      "published_at": "2026-12-02T15:00:24+00:00",
+      "thumbnail": "/images/youtube/vyDTwed8JRc.webp",
+      "embed_url": "https://www.youtube.com/embed/vyDTwed8JRc",
+      "watch_url": "https://youtu.be/vyDTwed8JRc"
+    },
+    {
       "id": "Z_LuqYSv-Dw",
-      "title": "Agente de IA que Responde como API, com Custo Zero (Google ADK)",
-      "description": "Faça seu agente de IA responder JSON como uma API, com custo zero de modelo: tudo rodando com modelos free.\nStructured Outputs no Google ADK com Pydantic, output_schema e output_key, usando LM Studio....",
+      "title": "Agente de IA Local que Responde JSON como API (Custo Zero)",
+      "description": "Rode um agente de IA local que responde JSON como uma API, com custo zero: Google ADK + Pydantic no LM Studio.\nStructured Outputs no Google ADK com output_schema e output_key, sem depender de API paga...",
       "published_at": "2026-11-30T15:00:20+00:00",
       "thumbnail": "/images/youtube/Z_LuqYSv-Dw.webp",
       "embed_url": "https://www.youtube.com/embed/Z_LuqYSv-Dw",
       "watch_url": "https://youtu.be/Z_LuqYSv-Dw"
-    },
-    {
-      "id": "0JEAWbpLbag",
-      "title": "Agente de IA local grátis: Google ADK com LM Studio (sem API paga)",
-      "description": "Aprenda a rodar agentes de IA do Google ADK usando modelos locais no LM Studio, sem depender do Gemini nem pagar por API.\nDescubra como configurar o LiteLLM com o LlmAgent, ajustar o .env e testar seu...",
-      "published_at": "2026-11-27T15:00:23+00:00",
-      "thumbnail": "/images/youtube/0JEAWbpLbag.webp",
-      "embed_url": "https://www.youtube.com/embed/0JEAWbpLbag",
-      "watch_url": "https://youtu.be/0JEAWbpLbag"
     }
   ],
-  "last_updated": "2026-12-01T12:23:48.880923",
+  "last_updated": "2026-12-02T15:03:16.867958",
   "total_videos": 2,
   "source": "rss_feed"
 }
