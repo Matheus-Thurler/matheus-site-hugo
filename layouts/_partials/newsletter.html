@@ -5,6 +5,7 @@
   <form class="newsletter-form" action="{{ $url }}" method="post">
     <input type="email" name="email" required autocomplete="email" spellcheck="false" placeholder="{{ i18n "newsletter_email" }}" aria-label="{{ i18n "newsletter_email_label" }}" />
     <input type="text" name="name" required autocomplete="name" placeholder="{{ i18n "newsletter_name" }}" aria-label="{{ i18n "newsletter_name" }}" />
+    <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <button type="submit" class="btn btn-primary">{{ i18n "newsletter_subscribe" }}</button>
   </form>
   <p class="newsletter-msg" role="status" hidden data-ok="{{ i18n "newsletter_success" }}" data-err="{{ i18n "newsletter_error" }}"></p>
