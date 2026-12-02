@@ -22,8 +22,8 @@ links:
     external: true
 
   - title: "Instagram"
-    description: "@maththurler.devops"
-    url: "https://instagram.com/maththurler.devops"
+    description: "@matheusthurler.ai"
+    url: "https://instagram.com/matheusthurler.ai"
     image: "/images/icons/instagram.png"
     external: true
 
