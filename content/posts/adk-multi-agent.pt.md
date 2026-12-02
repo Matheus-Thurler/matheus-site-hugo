@@ -12,7 +12,7 @@ tags: ['google-adk', 'ai-agents', 'multi-agent', 'yaml', 'python', 'tutorial', '
 categories: ['python']
 ---
 
-{{< youtube VIDEO_ID_ep05 >}}
+{{< youtube vyDTwed8JRc >}}
 
 Um agente só não precisa fazer tudo. No [episódio anterior](/pt/posts/adk-structured-outputs/) o agente passou a responder em JSON; agora são vários agentes, e um **coordenador** decide quem responde cada mensagem, ainda sem pagar nada por chamada. Este é o quinto vídeo da série **ADK, do iniciante ao avançado**, e o código está no [repositório](https://github.com/Matheus-Thurler/youtube-projects/tree/master/ADK-Iniciante%20ao%20Avancado/05-multi-agent).
 
