@@ -28,8 +28,8 @@ links:
     external: true
 
   - title: "TikTok"
-    description: "@matheusthurler.devops"
-    url: "https://www.tiktok.com/@matheusthurler.devops"
+    description: "@matheusthurler.ai"
+    url: "https://www.tiktok.com/@matheusthurler.ai"
     image: "/images/icons/tiktok.png"
     external: true
 
