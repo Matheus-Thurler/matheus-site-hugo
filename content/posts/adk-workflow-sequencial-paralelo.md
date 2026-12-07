@@ -12,7 +12,7 @@ tags: ['google-adk', 'ai-agents', 'workflow', 'python', 'tutorial', 'video']
 categories: ['python']
 ---
 
-{{< youtube VIDEO_ID_ep06 >}}
+{{< youtube gUHBjwuMP64 >}}
 
 In the [previous episode](/posts/adk-multi-agent/) the model decided which agent answered. That is great for routing, but it is probabilistic. When a process must always be the same, the order belongs in the code. This is the sixth video of the series **ADK, from beginner to advanced** (in Portuguese), and the code is in the [repository](https://github.com/Matheus-Thurler/youtube-projects/tree/master/ADK-Iniciante%20ao%20Avancado/06-sequential-parallel).
 

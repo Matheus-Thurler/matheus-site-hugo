@@ -12,7 +12,7 @@ tags: ['google-adk', 'ai-agents', 'workflow', 'python', 'tutorial', 'video']
 categories: ['python']
 ---
 
-{{< youtube VIDEO_ID_ep06 >}}
+{{< youtube gUHBjwuMP64 >}}
 
 No [episódio anterior](/pt/posts/adk-multi-agent/) o modelo decidia qual agente respondia. Isso é ótimo para roteamento, mas é probabilístico. Quando o processo tem que ser sempre igual, a ordem vai para o código. Este é o sexto vídeo da série **ADK, do iniciante ao avançado**, e o código está no [repositório](https://github.com/Matheus-Thurler/youtube-projects/tree/master/ADK-Iniciante%20ao%20Avancado/06-sequential-parallel).
 
