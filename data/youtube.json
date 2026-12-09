@@ -1,6 +1,15 @@
 {
   "recent_videos": [
     {
+      "id": "NWUuEj8_AXA",
+      "title": "Como Dar Memória ao Agente de IA: Google ADK (Session e State)",
+      "description": "Como dar memória a um agente de IA no Google ADK: entenda a diferença entre Session, State e Memory em Python.\nDuas sessões do mesmo usuário: o nome e o tema aparecem na segunda, mas o carrinho sumiu....",
+      "published_at": "2026-12-09T15:00:26+00:00",
+      "thumbnail": "/images/youtube/NWUuEj8_AXA.webp",
+      "embed_url": "https://www.youtube.com/embed/NWUuEj8_AXA",
+      "watch_url": "https://youtu.be/NWUuEj8_AXA"
+    },
+    {
       "id": "gUHBjwuMP64",
       "title": "Agentes de IA em Paralelo no Google ADK (Custo Zero)",
       "description": "Aprenda a criar agentes de IA com ordem fixa e execução paralela usando workflows baseados em grafos na Google ADK, sem depender da escolha probabilística do LLM, rodando num modelo local com custo ze...",
@@ -8,18 +17,9 @@
       "thumbnail": "/images/youtube/gUHBjwuMP64.webp",
       "embed_url": "https://www.youtube.com/embed/gUHBjwuMP64",
       "watch_url": "https://youtu.be/gUHBjwuMP64"
-    },
-    {
-      "id": "vyDTwed8JRc",
-      "title": "Agente de IA Feito com YAML (Google ADK, Custo Zero)",
-      "description": "Monte um time de agentes de IA no Google ADK: um coordenador que delega para especialistas, tudo rodando com modelos free.\nMulti-agent com sub_agents em 3 formas: Python, YAML com agent.py e só YAML, ...",
-      "published_at": "2026-12-02T15:00:24+00:00",
-      "thumbnail": "/images/youtube/vyDTwed8JRc.webp",
-      "embed_url": "https://www.youtube.com/embed/vyDTwed8JRc",
-      "watch_url": "https://youtu.be/vyDTwed8JRc"
     }
   ],
-  "last_updated": "2026-12-09T08:01:21.908490",
+  "last_updated": "2026-12-09T15:14:29.690577",
   "total_videos": 2,
   "source": "rss_feed"
 }
