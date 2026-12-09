@@ -2,7 +2,7 @@
   "recent_videos": [
     {
       "id": "gUHBjwuMP64",
-      "title": "Quem Decide a Ordem dos Agentes? Workflow no Google ADK (Custo Zero)",
+      "title": "Agentes de IA em Paralelo no Google ADK (Custo Zero)",
       "description": "Aprenda a criar agentes de IA com ordem fixa e execução paralela usando workflows baseados em grafos na Google ADK, sem depender da escolha probabilística do LLM, rodando num modelo local com custo ze...",
       "published_at": "2026-12-07T15:00:03+00:00",
       "thumbnail": "/images/youtube/gUHBjwuMP64.webp",
@@ -19,7 +19,7 @@
       "watch_url": "https://youtu.be/vyDTwed8JRc"
     }
   ],
-  "last_updated": "2026-12-07T15:15:41.552951",
+  "last_updated": "2026-12-09T08:01:21.908490",
   "total_videos": 2,
   "source": "rss_feed"
 }
