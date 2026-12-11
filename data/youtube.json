@@ -1,6 +1,15 @@
 {
   "recent_videos": [
     {
+      "id": "BDRbMi6qa18",
+      "title": "Como Fazer RAG no Agente de IA: Google ADK (Qdrant e Embeddings)",
+      "description": "Como fazer RAG em um agente de IA com Google ADK: o agente consulta os seus próprios documentos em vez de inventar a resposta. Veja a busca por significado com embeddings e um banco vetorial (Qdrant) ...",
+      "published_at": "2026-12-11T15:00:19+00:00",
+      "thumbnail": "/images/youtube/BDRbMi6qa18.webp",
+      "embed_url": "https://www.youtube.com/embed/BDRbMi6qa18",
+      "watch_url": "https://youtu.be/BDRbMi6qa18"
+    },
+    {
       "id": "NWUuEj8_AXA",
       "title": "Como Dar Memória ao Agente de IA: Google ADK (Session e State)",
       "description": "Como dar memória a um agente de IA no Google ADK: entenda a diferença entre Session, State e Memory em Python.\nDuas sessões do mesmo usuário: o nome e o tema aparecem na segunda, mas o carrinho sumiu....",
@@ -8,18 +17,9 @@
       "thumbnail": "/images/youtube/NWUuEj8_AXA.webp",
       "embed_url": "https://www.youtube.com/embed/NWUuEj8_AXA",
       "watch_url": "https://youtu.be/NWUuEj8_AXA"
-    },
-    {
-      "id": "gUHBjwuMP64",
-      "title": "Agentes de IA em Paralelo no Google ADK (Custo Zero)",
-      "description": "Aprenda a criar agentes de IA com ordem fixa e execução paralela usando workflows baseados em grafos na Google ADK, sem depender da escolha probabilística do LLM, rodando num modelo local com custo ze...",
-      "published_at": "2026-12-07T15:00:03+00:00",
-      "thumbnail": "/images/youtube/gUHBjwuMP64.webp",
-      "embed_url": "https://www.youtube.com/embed/gUHBjwuMP64",
-      "watch_url": "https://youtu.be/gUHBjwuMP64"
     }
   ],
-  "last_updated": "2026-12-09T15:14:29.690577",
+  "last_updated": "2026-12-11T15:04:37.797832",
   "total_videos": 2,
   "source": "rss_feed"
 }
