@@ -3,6 +3,12 @@ title: "Links"
 layout: "links"
 description: "Todos os meus links importantes em um só lugar"
 links:
+  - title: "Curso ADK grátis"
+    description: "Agentes de IA com Google ADK, do iniciante ao avançado"
+    url: "https://www.youtube.com/playlist?list=PLSajB-Xd-S50"
+    image: "/images/icons/youtube.png"
+    external: true
+
   - title: "Canal no YouTube"
     description: "Vídeos sobre DevOps, Kubernetes e Homelab"
     url: "https://youtube.com/@matheusthurler"
