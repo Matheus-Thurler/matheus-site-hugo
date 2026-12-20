@@ -11,7 +11,7 @@
     },
     {
       "id": "NWUuEj8_AXA",
-      "title": "Como Dar Memória ao Agente de IA: Google ADK (Session e State)",
+      "title": "Seu Agente de IA Esquece Tudo? Memória no Google ADK (Session e State)",
       "description": "Como dar memória a um agente de IA no Google ADK: entenda a diferença entre Session, State e Memory em Python.\nDuas sessões do mesmo usuário: o nome e o tema aparecem na segunda, mas o carrinho sumiu....",
       "published_at": "2026-12-09T15:00:26+00:00",
       "thumbnail": "/images/youtube/NWUuEj8_AXA.webp",
@@ -19,7 +19,7 @@
       "watch_url": "https://youtu.be/NWUuEj8_AXA"
     }
   ],
-  "last_updated": "2026-12-11T15:04:37.797832",
+  "last_updated": "2026-12-20T02:27:08.642783",
   "total_videos": 2,
   "source": "rss_feed"
 }
