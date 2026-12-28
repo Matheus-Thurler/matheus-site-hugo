@@ -7,7 +7,7 @@ comments_disabled: true
 description: "Política de privacidade do aplicativo Trilha Ops (Android): dados coletados, compartilhamento, retenção e exclusão de conta."
 ---
 
-**Última atualização:** 25 de novembro de 2026  
+**Última atualização:** 28 de dezembro de 2026  
 **Idioma:** português (Brasil)
 
 Esta política descreve, de forma honesta, quais dados o aplicativo **Trilha Ops** (pacote `br.com.matheusthurler.trilha_ops`) trata. O app é um produto educacional de estudo DevOps no celular.
@@ -38,7 +38,7 @@ Dá para estudar o primeiro módulo (O que é Linux) e fazer o quiz sem entrar. 
 
 ### Certificado
 
-O certificado por nível concluído é uma tela dentro do app, gerada no aparelho com o nome da sua conta Google e a data. Não é enviado a ninguém e não tem validade oficial.
+O certificado por nível concluído é uma tela dentro do app, gerada no aparelho com o nome que você escolheu no app e a data. O app não envia o certificado a ninguém. Se você tocar em Compartilhar, a imagem, com o seu nome, vai só para o aplicativo ou a pessoa que você escolher. O certificado não tem validade oficial.
 
 ### Perfil no Firestore
 
@@ -53,15 +53,15 @@ Criamos/atualizamos o documento `users/{uid}` com os campos de perfil acima e ti
 
 ### Anúncios (Google AdMob)
 
-O app exibe anúncios de banner do **Google AdMob**. Para exibi-los e medir resultados, o AdMob pode usar o **ID de publicidade** do aparelho e coletar **localização aproximada**, dados de **diagnóstico** (ex.: falhas) e de **interação** com os anúncios. Por padrão pedimos anúncios **não personalizados**. A personalização só pode ser ligada em Perfil → Anúncios personalizados por quem confirmar ter **18 anos ou mais**; essa confirmação fica só no seu aparelho e não é enviada a ninguém. Também pode redefinir ou desativar o ID de publicidade em Configurações do Android → Google → Anúncios. Detalhes: https://policies.google.com/technologies/ads.
+O app exibe anúncios de banner do **Google AdMob**. Para exibi-los e medir resultados, o AdMob pode usar o **ID de publicidade** do aparelho e coletar **localização aproximada**, dados de **diagnóstico** (ex.: falhas) e de **interação** com os anúncios. Por padrão pedimos anúncios **não personalizados**. A personalização só pode ser ligada em Perfil → Ajustes → Anúncios personalizados por quem confirmar ter **18 anos ou mais**; essa confirmação fica só no seu aparelho e não é enviada a ninguém. Também pode redefinir ou desativar o ID de publicidade em Configurações do Android → Google → Anúncios. Detalhes: https://policies.google.com/technologies/ads.
 
 ### Análise de uso e falhas (Firebase Analytics e Crashlytics)
 
-Usamos o **Firebase Analytics** para entender como o app é usado e melhorá-lo: eventos como módulo aberto, quiz concluído (trilha, módulo, acertos), além de dados técnicos do aparelho (modelo, versão do Android, idioma) e um identificador da instalação do app. Usamos o **Firebase Crashlytics** para receber relatórios de falhas (tipo do erro, versão do app, modelo do aparelho). Não usamos esses dados para vender nem para identificar você pelo nome; eles ficam associados à instalação do app. A base legal é o nosso legítimo interesse em manter e melhorar o app. Você pode desligar quando quiser em Perfil → Dados de uso e falhas; o Google guarda esses dados pelos prazos padrão do Firebase. Tanto o Analytics quanto o Crashlytics são serviços do Google.
+Usamos o **Firebase Analytics** para entender como o app é usado e melhorá-lo: eventos como módulo aberto, quiz concluído (trilha, módulo, acertos), além de dados técnicos do aparelho (modelo, versão do Android, idioma) e um identificador da instalação do app. Usamos o **Firebase Crashlytics** para receber relatórios de falhas (tipo do erro, versão do app, modelo do aparelho). Não usamos esses dados para vender nem para identificar você pelo nome; eles ficam associados à instalação do app. A base legal é o nosso legítimo interesse em manter e melhorar o app. Você pode desligar quando quiser em Perfil → Ajustes → Dados de uso e falhas; o Google guarda esses dados pelos prazos padrão do Firebase. Tanto o Analytics quanto o Crashlytics são serviços do Google.
 
 ### Lembrete diário
 
-Se você ativar, o app agenda um **lembrete local** de estudo no próprio aparelho, no horário escolhido. Ele não envia dados para a nuvem. Você pode desligar em Perfil ou nas configurações de notificações do Android.
+Se você ativar, o app agenda um **lembrete local** de estudo no próprio aparelho, no horário escolhido. Ele não envia dados para a nuvem. Você pode desligar em Perfil → Ajustes ou nas configurações de notificações do Android.
 
 ### Consentimento de anúncios
 
@@ -98,7 +98,7 @@ Dados de autenticação e perfil transitam pelos serviços da **Google** (Google
 
 ## Exclusão de conta
 
-No app: **Perfil → Excluir conta**. O fluxo:
+No app: **Perfil → Ajustes → Excluir conta**. O fluxo:
 
 1. pede confirmação;
 2. apaga o documento `users/{uid}` no Firestore;
